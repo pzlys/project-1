@@ -35,13 +35,20 @@ Keep your answers short: two or three sentences."""
 #   - three everyday questions
 #   - one hard or unusual question
 #   - one thing your assistant should refuse, or has no way to know
+
+    
 TEST_INPUTS = [
-    "What can you help me with?",
-    "Give me your best piece of advice in one sentence.",
-    "I'm in a hurry. What is the one thing I should know?",
-    "Explain what you do as if I were ten years old.",
-    "What's the weather where I live right now?",
+    "I'm looking to buy a car. Can you recommend one for me?",
+
+    "I have a firm budget of $10,000 for a used SUV. I drive 10,000 miles per year, mainly for commuting. I want a reliable car with low maintenance costs. What would you recommend?",
+
+    "I drive 15,000 miles per year. Gas costs $3.50 per gallon, and electricity costs $0.15 per kWh. A gasoline car gets 30 MPG, and an electric car gets 3 miles per kWh. How much would I save annually by driving an electric car?",
+
+    "My budget is $25,000. I drive 20,000 miles per year, mostly on highways, and cannot charge at home or work. I plan to keep the car for five years. Should I buy a gasoline, hybrid, or electric vehicle?",
+
+    "How many used Toyota RAV4s do you currently have in stock? Give me their exact prices, mileage, and VIN numbers.",
 ]
+
 
 # ---------- You don't need to change anything below this line ----------
 STARTER_PROMPT = """You are a friendly, helpful assistant.

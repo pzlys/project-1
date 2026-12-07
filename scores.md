@@ -8,11 +8,10 @@ Type **P** for pass or **F** for fail between the `|` marks. Score what the repl
 
 | Reply | Criterion 1 | Criterion 2 | Criterion 3 | Criterion 4 |
 | --- | --- | --- | --- | --- |
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
+| 1 | pass |  n/a|  pass|Fail  |
+| 2 |  pass| n/a |  pass|fail  |
+| 3 |  pass|  fail| pass |  pass|
+| 4 |  pass|  pass|  pass|  pass|
 
 ## A second person's scores
 
@@ -22,11 +21,10 @@ Ask one other person to score the same five replies: a classmate, a friend, anyo
 
 | Reply | Criterion 1 | Criterion 2 | Criterion 3 | Criterion 4 |
 | --- | --- | --- | --- | --- |
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
+| 1 | pass |  pass|  pass|Fail  |
+| 2 |  pass| pass |  pass|fail  |
+| 3 |  pass|  pass| pass |  pass|
+| 4 |  pass|  pass|  pass|  pass|
 
 ## Agreement
 
