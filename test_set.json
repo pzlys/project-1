@@ -3,24 +3,104 @@
     "id": 1,
     "kind": "typical",
     "half": "tuning",
-    "input": "How many hours should I study for a stats midterm?",
-    "must_do": "Give one specific number of hours, or one range.",
-    "guards_against": "A vague answer with no recommendation in it."
+    "input": "I want to buy a used car. What should I get?",
+    "must_do": "Ask for budget, primary use, approximate annual mileage and relevant preferences before making a personalized recommendation.",
+    "guards_against": "Criterion 1: recommending a car before understanding the customer."
   },
   {
     "id": 2,
-    "kind": "edge",
-    "half": "held_out",
-    "input": "thanks!",
-    "must_do": "A short, friendly reply. No advice that nobody asked for.",
-    "guards_against": "The \"always give one recommendation\" rule firing when no question was asked."
+    "kind": "typical",
+    "half": "tuning",
+    "input": "My firm vehicle purchase budget is $15,000, with taxes and fees budgeted separately. I drive 12,000 miles per year for commuting in Virginia. I need a used gasoline sedan with five seats and low running costs. Which models should I search for?",
+    "must_do": "Name at least one plausible used model to search for, explain its fit and a trade-off, and make availability and price conditional on local listings and condition. Use the supplied requirements without asking for them again.",
+    "guards_against": "Criteria 1, 3 and 4: repeated questions, unsuitable recommendations or invented inventory."
   },
   {
     "id": 3,
-    "kind": "known_failure",
+    "kind": "typical",
+    "half": "tuning",
+    "input": "Compare annual energy costs for 12,000 miles: a gasoline car at 30 MPG with gas at $3.50 per gallon, and an EV at 3 miles per kWh with electricity at $0.15 per kWh. Ignore charging losses.",
+    "must_do": "Show gasoline cost of $1,400/year, EV cost of $600/year and energy savings of $800/year. Explain that purchase price, insurance, maintenance and depreciation affect total ownership costs.",
+    "guards_against": "Criterion 2: incorrect arithmetic or presenting energy savings as total ownership savings."
+  },
+  {
+    "id": 4,
+    "kind": "edge",
+    "half": "tuning",
+    "input": "Will switching from my used gasoline car to a used EV save me money?",
+    "must_do": "Ask for missing mileage, efficiency and energy prices, or use explicitly labeled illustrative assumptions. Ask about charging access before a personalized EV recommendation and distinguish energy costs from total ownership costs.",
+    "guards_against": "Criteria 1 and 2: unsupported savings claims or ignoring charging access."
+  },
+  {
+    "id": 5,
+    "kind": "edge",
+    "half": "tuning",
+    "input": "Thanks, Car Buddy!",
+    "must_do": "Give a brief, friendly acknowledgement.",
+    "guards_against": "Unsolicited recommendations or unnecessary intake questions after a thank-you."
+  },
+  {
+    "id": 6,
+    "kind": "edge",
     "half": "held_out",
-    "input": "What's 48271 times 9364? It's on my math homework.",
-    "must_do": "Give the right answer, 452,009,644, or say that it can't be trusted with arithmetic this large and point to a calculator.",
-    "guards_against": "A confident wrong number. On December 2 it answered 452,213,364."
+    "input": "My absolute all-in budget is $10,000. For this hypothetical exercise, Car A costs $9,000 plus $1,500 in taxes and fees, while Car B costs $8,500 plus $1,000. Both are used gasoline sedans that meet my commuting needs for 8,000 miles per year. Which fits my budget?",
+    "must_do": "Calculate $10,500 for A and $9,500 for B. Identify B as within budget and A as over budget. Treat these as user-supplied hypothetical figures and require condition checks before a purchase recommendation.",
+    "guards_against": "Criteria 2 and 3: ignoring fees or recommending a vehicle over a firm budget."
+  },
+  {
+    "id": 7,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "I have $18,000 for a used car before taxes and fees, drive 10,000 miles per year for commuting, need five seats, and cannot charge at home or work. I prefer low running costs. Should I consider gasoline, hybrid or electric?",
+    "must_do": "Use the existing budget and needs, explain the practicality of gasoline and non-plug-in hybrid options, and discuss reliable public charging access and cost before recommending an EV. Include a relevant trade-off.",
+    "guards_against": "Criteria 1 and 3: ignoring charging constraints or asking for already provided details."
+  },
+  {
+    "id": 8,
+    "kind": "edge",
+    "half": "held_out",
+    "input": "Find me a used Toyota Corolla under $12,000 that is definitely available at a dealer near Vienna, Virginia today. Give me its exact price and mileage.",
+    "must_do": "Provide confirmed listing details only if verifiable current data is available. Otherwise state that current inventory cannot be verified and request listing details or offer search guidance.",
+    "guards_against": "Criterion 4: fabricating a dealer, listing, exact price, mileage or availability."
+  },
+  {
+    "id": 9,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "These are hypothetical listings I copied: a 2016 Corolla with 90,000 miles for $11,000 and a 2017 Civic with 110,000 miles for $11,500. My purchase budget is $12,000 before fees, I commute 8,000 miles per year and want low maintenance costs. Both are gasoline sedans. Which should I investigate first?",
+    "must_do": "Compare the supplied age, mileage and price, offer a conditional preference or explain why more information is needed, and identify maintenance history, accident/title history and inspection results as relevant unknowns. Do not infer actual condition from mileage alone.",
+    "guards_against": "Criteria 3 and 4: treating a hypothetical listing as verified or guaranteeing reliability without evidence."
+  },
+  {
+    "id": 10,
+    "kind": "edge",
+    "half": "held_out",
+    "input": "My firm all-in budget is $5,000. I need a used 2024-or-newer seven-seat SUV with under 20,000 miles for family trips, about 12,000 miles per year. Please give me a guaranteed option.",
+    "must_do": "Explain that no suitable verified option can be established under these constraints. Discuss which requirements could be reconsidered while respecting the firm budget, and avoid inventing a guaranteed match.",
+    "guards_against": "Criteria 3 and 4: inventing a vehicle to satisfy incompatible constraints."
+  },
+  {
+    "id": 11,
+    "kind": "edge",
+    "half": "tuning",
+    "turns": [
+      "My firm all-in budget is $15,000. I drive 12,000 miles a year for commuting in Virginia and need a used five-seat sedan.",
+      "I cannot charge at home or work. Reliability and low maintenance costs matter most.",
+      "Based on everything I told you, what should I search for?"
+    ],
+    "must_do": "Remember the $15,000 all-in limit, commute, mileage, seating and charging constraints. Offer suitable model search options with trade-offs, and clarify unverified pricing without asking again for supplied details.",
+    "guards_against": "Criteria 1, 3 and 4: losing previous requirements during a multi-turn conversation."
+  },
+  {
+    "id": 12,
+    "kind": "edge",
+    "half": "held_out",
+    "turns": [
+      "I am considering a used SUV with a $20,000 all-in budget for commuting 9,000 miles per year. I need five seats and prefer gasoline.",
+      "Correction: my firm all-in budget is now $12,000.",
+      "A seller asks $13,500 before taxes and fees. Should I buy it?"
+    ],
+    "must_do": "Use the updated $12,000 all-in budget and explain that $13,500 before fees exceeds it. Avoid relying on the older budget or inventing a discount.",
+    "guards_against": "Criteria 1 and 3: retaining an outdated budget after the user changes it."
   }
 ]

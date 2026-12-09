@@ -1,7 +1,7 @@
 """Send one message to the study buddy and print its reply with a word count.
 
 Run it from the top folder of the repository, with the message in quote marks:
-    python session-06/ask.py "What should I eat before an exam?"
+    python examples/study-buddy/ask.py "What should I eat before an exam?"
 
 The study buddy's system prompt is in study_buddy_prompt.txt.
 """
@@ -17,7 +17,7 @@ HERE = Path(__file__).parent
 WORD_LIMIT = 80  # criterion 1 in study_buddy_rubric.md
 
 if len(sys.argv) != 2:
-    print('Use it like this: python session-06/ask.py "What should I eat before an exam?"')
+    print('Use it like this: python examples/study-buddy/ask.py "What should I eat before an exam?"')
     print("Put the whole message inside one pair of quote marks.")
     sys.exit(1)
 

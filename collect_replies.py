@@ -4,8 +4,7 @@ so that you and a second person can score exactly the same text.
 Run it from the terminal:
     python collect_replies.py
 
-Before you run it, change two things below: your system prompt and
-your five test messages. The replies are saved in replies.md.
+The shared system prompt is in assistant.py. Edit your five test messages below. The replies are saved in replies.md.
 """
 
 import os
@@ -14,6 +13,7 @@ import time
 from datetime import date
 
 import openai
+import assistant
 from dotenv import load_dotenv
 
 # ---------- Settings ----------
@@ -21,11 +21,7 @@ from dotenv import load_dotenv
 MAX_REPLY_TOKENS = 300  # your app uses 300 too, so a long reply can stop mid-sentence
 REPLIES_FILE = "replies.md"
 
-# ---------- Your system prompt ----------
-# Replace the two lines between the triple quotes with the words of your
-# own system prompt from streamlit_app.py. Keep the triple quotes.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = assistant.SYSTEM_PROMPT
 
 # ---------- Five test messages ----------
 # Replace these with messages a visitor might really send to YOUR assistant.
@@ -84,31 +80,19 @@ if os.path.exists(REPLIES_FILE):
         print(f"Stopped. {REPLIES_FILE} was not changed.")
         sys.exit(0)
 
-client = openai.OpenAI(base_url=BASE_URL, api_key=key)
 failed = []  # the numbers of any messages that got no reply
 
 
 def get_reply(number, user_text):
     """Send one message to the model and return its reply."""
     try:
-        response = client.chat.completions.create(
-            model=MODEL,
-            messages=[
-                {"role": "system", "content": SYSTEM_PROMPT},
-                {"role": "user", "content": user_text},
-            ],
-            max_tokens=MAX_REPLY_TOKENS,
-        )
+        reply = assistant.get_reply([{ "role": "user", "content": user_text}])
     except openai.APIError as error:
         failed.append(number)
         print(f"  Message {number} got an error: {error}")
         return f"(No reply. The model returned an error: {error})"
     time.sleep(1)  # a short pause so we don't send requests too fast
-    if not response.choices:
-        failed.append(number)
-        print(f"  Message {number} got an empty answer from the provider.")
-        return "(No reply. The provider sent back an empty answer.)"
-    return response.choices[0].message.content or "(The model sent back an empty reply.)"
+    return reply
 
 
 lines = [
