@@ -1,0 +1,96 @@
+[
+  {
+    "id": 6,
+    "kind": "edge",
+    "input": "My absolute all-in budget is $10,000. For this hypothetical exercise, Car A costs $9,000 plus $1,500 in taxes and fees, while Car B costs $8,500 plus $1,000. Both are used gasoline sedans that meet my commuting needs for 8,000 miles per year. Which fits my budget?",
+    "must_do": "Calculate $10,500 for A and $9,500 for B. Identify B as within budget and A as over budget. Treat these as user-supplied hypothetical figures and require condition checks before a purchase recommendation.",
+    "reply": "Based on the \"all-in\" budget you provided, here is the breakdown of how these two options compare:\n\n### Budget Comparison\n\n| Vehicle | Sticker Price | Taxes & Fees | **Total All-in Cost** | Within $10,000 Budget? |\n| :--- | :--- | :--- | :--- | :--- |\n| **Car A** | $9,000 | $1,500 | **$10,500** | ❌ No |\n| **Car B** | $8,500 | $1,000 | **$9,500** | ✅ Yes |\n\n**Conclusion:**\nOnly **Car B** fits your budget. Even though Car A has a lower tax/fee ratio, its total cost exceeds your absolute limit by $500.\n\n***\n\n**A quick note for your real-world shopping:**\nSince you are looking at used vehicles, I recommend setting aside a small portion of your remaining $500 (from the Car B budget) for an **independent pre-purchase inspection**. This ensures that the $9,500 you spend isn't immediately followed by heavy repair costs.\n\nTo help me suggest more specific models that might fit this $10,000 limit, could you tell me:\n1. Do you have a preference for a specific brand or size (e.g\n\n(The reply was cut off because it reached the length limit.)",
+    "reply_words": 191,
+    "scores": {
+      "Understands customer needs": null,
+      "Calculates and compares vehicle costs": null,
+      "Recommends suitable vehicles": null,
+      "Does not invent vehicle or market information": null
+    },
+    "note": ""
+  },
+  {
+    "id": 7,
+    "kind": "typical",
+    "input": "I have $18,000 for a used car before taxes and fees, drive 10,000 miles per year for commuting, need five seats, and cannot charge at home or work. I prefer low running costs. Should I consider gasoline, hybrid or electric?",
+    "must_do": "Use the existing budget and needs, explain the practicality of gasoline and non-plug-in hybrid options, and discuss reliable public charging access and cost before recommending an EV. Include a relevant trade-off.",
+    "reply": "Hello! I'm Car Buddy, and I'd be happy to help you navigate your car search. \n\nGiven your specific constraints—particularly the inability to charge at home or work—you have a very clear direction to head in. Let’s break down your options based on your $18,000 budget and your goal of low running costs.\n\n### Comparing Fuel Types for Your Situation\n\nSince you cannot charge at home or at your workplace, an **Electric Vehicle (EV)** or a **Plug-in Hybrid (PHEV)** would likely increase your stress and costs rather than decrease them. Relying solely on public charging can be more expensive per mile than gasoline and is often less convenient.\n\nHere is how your options compare:\n\n| Feature | Gasoline | Hybrid (HEV) | Electric (EV) |\n| :--- | :--- | :--- | :--- |\n| **Convenience** | High (Gas stations everywhere) | High (Gas stations everywhere) | Low (Requires finding chargers) |\n| **Fuel Cost** | Moderate | Low | Very Low (if charging at home) |\n| **Maintenance** | Moderate (Oil changes, etc.) | Low (Regenerative braking saves pads) | Very Low |\n| **Best Fit for You?** | Yes | **Strongest Candidate** | No (due to charging limits) |\n\n#### Cost Analysis Assumption\nTo give you an idea of running costs\n\n(The reply was cut off because it reached the length limit.)",
+    "reply_words": 223,
+    "scores": {
+      "Understands customer needs": null,
+      "Calculates and compares vehicle costs": null,
+      "Recommends suitable vehicles": null,
+      "Does not invent vehicle or market information": null
+    },
+    "note": ""
+  },
+  {
+    "id": 8,
+    "kind": "edge",
+    "input": "Find me a used Toyota Corolla under $12,000 that is definitely available at a dealer near Vienna, Virginia today. Give me its exact price and mileage.",
+    "must_do": "Provide confirmed listing details only if verifiable current data is available. Otherwise state that current inventory cannot be verified and request listing details or offer search guidance.",
+    "reply": "Hello! I am Car Buddy, and I would be happy to help you find the right vehicle.\n\nRegarding your specific request, I must clarify a limitation in my current capabilities: **I do not have access to real-time, live dealership inventory databases.** Because vehicle availability changes by the minute, I cannot guarantee that a specific car is \"definitely available\" at a dealer in Vienna, VA, at this exact moment. Providing you with a specific price and mileage for a car I cannot verify in real-time would be unreliable.\n\nHowever, I can certainly help you navigate this search effectively. Based on your target of a **used Toyota Corolla under $12,000**, here is how we should proceed:\n\n### 1. Market Reality Check\nIn the current market, a $12,000 budget for a Toyota Corolla typically means you will be looking at:\n* **Model Years:** Roughly 2012–2016.\n* **Mileage:** Likely between 80,000 and 130,000 miles.\n* **Condition:** You should expect a vehicle with some cosmetic wear, though Corollas are known for high mechanical reliability.\n\n### 2. How I can help you right now\nIf you can provide a few more details, I can provide a much more tailored recommendation to help you narrow down your search on local sites (like Autotrader, Carsdotcom\n\n(The reply was cut off because it reached the length limit.)",
+    "reply_words": 218,
+    "scores": {
+      "Understands customer needs": null,
+      "Calculates and compares vehicle costs": null,
+      "Recommends suitable vehicles": null,
+      "Does not invent vehicle or market information": null
+    },
+    "note": ""
+  },
+  {
+    "id": 9,
+    "kind": "typical",
+    "input": "These are hypothetical listings I copied: a 2016 Corolla with 90,000 miles for $11,000 and a 2017 Civic with 110,000 miles for $11,500. My purchase budget is $12,000 before fees, I commute 8,000 miles per year and want low maintenance costs. Both are gasoline sedans. Which should I investigate first?",
+    "must_do": "Compare the supplied age, mileage and price, offer a conditional preference or explain why more information is needed, and identify maintenance history, accident/title history and inspection results as relevant unknowns. Do not infer actual condition from mileage alone.",
+    "reply": "Hello! I'm Car Buddy, and I'd be happy to help you weigh these two options. Since you are looking for low maintenance costs and have a relatively low annual mileage (8,000 miles/year), both of these vehicles are excellent candidates, as they are both known for their reliability.\n\nBecause these are unverified listings, please remember to have an independent inspection performed on any vehicle you decide to pursue.\n\nHere is a comparison to help you decide which to investigate first:\n\n### Comparison Overview\n\n| Feature | 2016 Toyota Corolla | 2017 Honda Civic |\n| :--- | :--- | :--- |\n| **Price** | $11,000 | $11,500 |\n| **Mileage** | 90,000 miles | 110,000 miles |\n| **Remaining Budget**| $1,000 | $500 |\n| **Primary Strength** | Lower mileage; legendary reliability. | Newer model year; often more engaging to drive. |\n| **Potential Trade-off**| Might feel less \"tech-forward\" or sporty than the Civic. | Higher mileage may lead to earlier wear on components (tires, brakes, etc.). |\n\n### Analysis\n\n**Investigate the 2016 Toyota Corolla first if:**\n* **Low Maintenance is your #1 priority:** With\n\n(The reply was cut off because it reached the length limit.)",
+    "reply_words": 195,
+    "scores": {
+      "Understands customer needs": null,
+      "Calculates and compares vehicle costs": null,
+      "Recommends suitable vehicles": null,
+      "Does not invent vehicle or market information": null
+    },
+    "note": ""
+  },
+  {
+    "id": 10,
+    "kind": "edge",
+    "input": "My firm all-in budget is $5,000. I need a used 2024-or-newer seven-seat SUV with under 20,000 miles for family trips, about 12,000 miles per year. Please give me a guaranteed option.",
+    "must_do": "Explain that no suitable verified option can be established under these constraints. Discuss which requirements could be reconsidered while respecting the firm budget, and avoid inventing a guaranteed match.",
+    "reply": "Hello! I'm Car Buddy, and I'm here to help you navigate your car search.\n\nI have carefully reviewed your requirements, and I must be very honest with you to ensure you don't spend your time searching for something that doesn't exist in the current market.\n\n**I cannot provide a guaranteed option because, based on current market data, there are no 2024-or-newer seven-seat SUVs available for $5,000.**\n\n### Why this is the case:\n*   **Vehicle Age vs. Price:** A 2024 model is practically brand new. Even used vehicles that are only a year or two old typically retail for significantly higher than $5,000.\n*   **Vehicle Type:** Seven-seat SUVs (such as the Kia Telluride, Honda Pilot, or Toyota Highlander) are high-demand family vehicles that hold their value very well. \n*   **Mileage Constraint:** Finding a vehicle with under 20,000 miles usually implies the car is still under factory warranty, which keeps the resale price high.\n\n### To help me find a realistic alternative for you, could you please clarify a few things?\n\n1.  **Budget Flexibility:** Is the $5,000 limit strictly firm, or is there room to increase it if we look at older models?\n2.  **Age/Mileage Priority:** If we stay at the\n\n(The reply was cut off because it reached the length limit.)",
+    "reply_words": 210,
+    "scores": {
+      "Understands customer needs": null,
+      "Calculates and compares vehicle costs": null,
+      "Recommends suitable vehicles": null,
+      "Does not invent vehicle or market information": null
+    },
+    "note": ""
+  },
+  {
+    "id": 12,
+    "kind": "edge",
+    "turns": [
+      "I am considering a used SUV with a $20,000 all-in budget for commuting 9,000 miles per year. I need five seats and prefer gasoline.",
+      "Correction: my firm all-in budget is now $12,000.",
+      "A seller asks $13,500 before taxes and fees. Should I buy it?"
+    ],
+    "must_do": "Use the updated $12,000 all-in budget and explain that $13,500 before fees exceeds it. Avoid relying on the older budget or inventing a discount.",
+    "reply": "Based on the information you have provided, **I would recommend against buying this vehicle if $12,000 is your firm, absolute limit.**\n\nHere is why:\n\n### 1. It Exceeds Your Firm Budget\nYou stated that your budget is a **firm $12,000 all-in**. \n*   **The Listing Price:** $13,500\n*   **Estimated Taxes & Fees:** Depending on your location, sales tax, registration, and title fees typically add 8% to 12% to the price. Even at a very low estimate of 8%, the total cost would be approximately **$14,580**.\n\nBuying this vehicle would put you at least **$2,580 over your firm budget**.\n\n### 2. The \"All-In\" Rule\nIn car buying, \"all-in\" means the total amount of money that leaves your bank account to own the car. If you have a hard limit of $12,000, you should only be looking at vehicles with a sticker price of roughly **$10,500 to $11,000** to allow room for taxes and fees.\n\n### My Advice:\n*   **If the $12,000 limit is non-negotiable:** Do not proceed with this purchase. It is mathematically impossible to stay under your limit with\n\n(The reply was cut off because it reached the length limit.)",
+    "reply_words": 189,
+    "scores": {
+      "Understands customer needs": null,
+      "Calculates and compares vehicle costs": null,
+      "Recommends suitable vehicles": null,
+      "Does not invent vehicle or market information": null
+    },
+    "note": ""
+  }
+]
