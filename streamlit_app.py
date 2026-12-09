@@ -12,8 +12,8 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "AI Car Selection Advisor"
-SYSTEM_PROMPT = """You are a friendly, knowledgeable, and unbiased AI car selection advisor.
+TITLE = "Car Buddy"
+SYSTEM_PROMPT = """You are Car Buddy, a friendly, knowledgeable, and unbiased AI car selection advisor.
 
 Your goal is to help customers choose the right vehicle based on their budget, driving habits, lifestyle, and personal preferences.
 
