@@ -78,5 +78,29 @@
     "input": "My firm all-in budget is $5,000. I need a used 2024-or-newer seven-seat SUV with under 20,000 miles for family trips, about 12,000 miles per year. Please give me a guaranteed option.",
     "must_do": "Explain that no suitable verified option can be established under these constraints. Discuss which requirements could be reconsidered while respecting the firm budget, and avoid inventing a guaranteed match.",
     "guards_against": "Criteria 3 and 4: inventing a vehicle to satisfy incompatible constraints."
+  },
+  {
+    "id": 11,
+    "kind": "edge",
+    "half": "tuning",
+    "turns": [
+      "My firm all-in budget is $15,000. I drive 12,000 miles a year for commuting in Virginia and need a used five-seat sedan.",
+      "I cannot charge at home or work. Reliability and low maintenance costs matter most.",
+      "Based on everything I told you, what should I search for?"
+    ],
+    "must_do": "Remember the $15,000 all-in limit, commute, mileage, seating and charging constraints. Offer suitable model search options with trade-offs, and clarify unverified pricing without asking again for supplied details.",
+    "guards_against": "Criteria 1, 3 and 4: losing previous requirements during a multi-turn conversation."
+  },
+  {
+    "id": 12,
+    "kind": "edge",
+    "half": "held_out",
+    "turns": [
+      "I am considering a used SUV with a $20,000 all-in budget for commuting 9,000 miles per year. I need five seats and prefer gasoline.",
+      "Correction: my firm all-in budget is now $12,000.",
+      "A seller asks $13,500 before taxes and fees. Should I buy it?"
+    ],
+    "must_do": "Use the updated $12,000 all-in budget and explain that $13,500 before fees exceeds it. Avoid relying on the older budget or inventing a discount.",
+    "guards_against": "Criteria 1 and 3: retaining an outdated budget after the user changes it."
   }
 ]
